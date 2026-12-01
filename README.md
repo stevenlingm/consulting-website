@@ -18,6 +18,6 @@ npx serve .
 
 ## Editing
 
-- **Accent colour:** change `--accent` near the top of `index.html`.
+- **Accent colour:** change `--accent` near the top of `index.html` (the site uses a dark theme; keep the accent light enough for the dark button text).
 - **Placeholders:** replace the text in `[brackets]` (testimonial, email, phone, location, registration number) and the business name "Northbridge Advisory".
 - **Contact email:** update both the `mailto:` link and its visible text in the footer.
